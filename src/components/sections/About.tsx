@@ -9,7 +9,7 @@ import Tilt from "../ui/Tilt";
 import { profile,techIcons } from "@/data/profile";
 import { projects } from "@/data/projects";
 const info=[[MapPin,profile.location,"#about"],[Mail,profile.email,`mailto:${profile.email}`],[Github,profile.github.replace("https://",""),profile.github],[Linkedin,profile.linkedin.replace("https://",""),profile.linkedin]] as const;
-const stats=[["2+ Years", "Professional Experience"],[projects.length,"","Featured Projects"],[20,"+","Technologies"]] as const;
+const stats=[[3,"","Years Experience"],[projects.length,"","Featured Projects"],[20,"+","Technologies"]] as const;
 export default function About(){return(<section id="about" className="px-6 py-24"><div className="mx-auto grid max-w-7xl items-center gap-14 lg:grid-cols-[minmax(0,420px)_1fr]">
  <Reveal x={-40} y={0}><Tilt max={6}><div className="relative mx-auto max-w-sm">
   <div className="absolute -inset-4 rounded-[2.2rem] border-2 border-dashed border-copper/30" style={{animation:"spin 40s linear infinite"}}/>
