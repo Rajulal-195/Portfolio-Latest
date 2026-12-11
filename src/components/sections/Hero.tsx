@@ -23,6 +23,6 @@ export default function Hero(){return(
   <motion.div initial={{opacity:0,y:16}} animate={{opacity:1,y:0}} transition={{delay:1.3}} className="mt-8 flex flex-col gap-3 sm:flex-row"><Button href="#projects">View My Work <ArrowRight size={16}/></Button><Button href={profile.resume} download="Raju-Lal-Resume.pdf" variant="ghost"><Download size={16}/>Download Resume</Button></motion.div>
   <motion.ul initial={{opacity:0,y:12}} animate={{opacity:1,y:0}} transition={{delay:1.5}} className="mt-8 flex flex-wrap gap-3 text-sm">
    <li className="chip !px-4 !py-2"><span className="grid h-6 w-6 place-items-center rounded-full bg-copper/10 text-copper"><MapPin size={14}/></span>{profile.location}</li>
-   <li className="chip !px-4 !py-2"><span className="grid h-6 w-6 place-items-center rounded-full bg-copper/10 text-copper"><Briefcase size={14}/></span>2+ Years Experience</li>
+   <li className="chip !px-4 !py-2"><span className="grid h-6 w-6 place-items-center rounded-full bg-copper/10 text-copper"><Briefcase size={14}/></span>3 Years Experience</li>
    <li className="chip !px-4 !py-2 text-copper2"><span className="relative flex h-2.5 w-2.5"><span className="absolute h-full w-full animate-ping rounded-full bg-emerald-500/70"/><span className="h-2.5 w-2.5 rounded-full bg-emerald-500"/></span>Available for opportunities</li></motion.ul></div>
  <motion.div initial={{opacity:0,scale:.8}} animate={{opacity:1,scale:1}} transition={{duration:1,delay:.3}}><Art/></motion.div></div></section>);}
